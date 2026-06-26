@@ -74,7 +74,7 @@ R11-Integrated-API-Caching-Service/
 ## 1. Clone the Repository
 
 ```bash id="3ixjg8"
-git clone https://github.com/your-username/R11-Integrated-API-Caching-Service.git
+git clone  https://github.com/shubhamgaurav90/integrated_API_cache.git
 cd R11-Integrated-API-Caching-Service
 ```
 
