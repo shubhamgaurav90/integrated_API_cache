@@ -77,9 +77,6 @@ R11-Integrated-API-Caching-Service/
 git clone  https://github.com/shubhamgaurav90/integrated_API_cache.git
 cd R11-Integrated-API-Caching-Service
 ```
-
-Replace `your-username` with your GitHub username.
-
 ---
 
 ## 2. Create a Virtual Environment
